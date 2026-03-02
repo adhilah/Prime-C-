@@ -1,0 +1,14 @@
+C:\Users\Athila\Desktop\.net\prime\bin\Debug\net10.0\prime.exe
+C:\Users\Athila\Desktop\.net\prime\bin\Debug\net10.0\prime.deps.json
+C:\Users\Athila\Desktop\.net\prime\bin\Debug\net10.0\prime.runtimeconfig.json
+C:\Users\Athila\Desktop\.net\prime\bin\Debug\net10.0\prime.dll
+C:\Users\Athila\Desktop\.net\prime\bin\Debug\net10.0\prime.pdb
+C:\Users\Athila\Desktop\.net\prime\obj\Debug\net10.0\prime.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Athila\Desktop\.net\prime\obj\Debug\net10.0\prime.AssemblyInfoInputs.cache
+C:\Users\Athila\Desktop\.net\prime\obj\Debug\net10.0\prime.AssemblyInfo.cs
+C:\Users\Athila\Desktop\.net\prime\obj\Debug\net10.0\prime.csproj.CoreCompileInputs.cache
+C:\Users\Athila\Desktop\.net\prime\obj\Debug\net10.0\prime.dll
+C:\Users\Athila\Desktop\.net\prime\obj\Debug\net10.0\refint\prime.dll
+C:\Users\Athila\Desktop\.net\prime\obj\Debug\net10.0\prime.pdb
+C:\Users\Athila\Desktop\.net\prime\obj\Debug\net10.0\prime.genruntimeconfig.cache
+C:\Users\Athila\Desktop\.net\prime\obj\Debug\net10.0\ref\prime.dll
